@@ -1,0 +1,24 @@
+.switchBanner {
+  background: #1a1a1a;
+  color: rgba(255,255,255,0.8);
+  font-size: 13px;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0;
+  font-family: "Malgun Gothic", sans-serif;
+}
+.switchBtn {
+  background: #C40018;
+  color: #fff;
+  padding: 6px 16px;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+.switchBtn:hover {
+  background: #9B000F;
+}
